@@ -1,0 +1,1 @@
+const o="https://lyreyja.com/silk/";function a(){const n=new URL(o);return window.top===window.self&&location.origin===n.origin&&(location.pathname===n.pathname||location.pathname===n.pathname+"index.html")}export{a,o as h};

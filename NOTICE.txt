@@ -1,0 +1,6 @@
+丝织工坊 · 非官方技术演示
+角色、名称、美术、动画及原声归相应权利人所有。此演示不授予提取或再分发第三方素材的许可。
+雾宁使用原声剪辑，其他四位角色使用合成试音。
+织物交互部分参考并改编自 Li ChangLong (csdjk) 的 Silk & Shade。
+https://github.com/csdjk/LcL-SilkAndShade
+开源组件声明见 SilkAndShade-LICENSE.txt 与 three-LICENSE.txt。
